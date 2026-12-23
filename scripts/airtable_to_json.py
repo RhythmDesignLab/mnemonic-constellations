@@ -82,9 +82,29 @@ def credit(v):
 
 
 def download(url, dest):
+    """Scarica un allegato di Airtable e lo salva come JPEG per il web (lato lungo max 1600 px)."""
     dest.parent.mkdir(parents=True, exist_ok=True)
-    with urllib.request.urlopen(url, timeout=60) as r, open(dest, "wb") as f:
-        f.write(r.read())
+    with urllib.request.urlopen(url, timeout=60) as r:
+        data = r.read()
+    try:
+        from PIL import Image, ImageOps
+        import io
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert("RGB")
+        im.thumbnail((1600, 1600))
+        im.save(dest, "JPEG", quality=85)
+    except Exception as e:  # formato non leggibile (es. HEIC): salvo il file così com'è
+        print(f"attenzione: non riesco a convertire {dest.name} ({e}); lo salvo com'è", file=sys.stderr)
+        dest.write_bytes(data)
+
+
+def load_manifest():
+    try:
+        return json.loads((IMG / "airtable.json").read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+MANIFEST = None
 
 
 def make_thumb(src, dest):
@@ -124,28 +144,39 @@ def to_object(fields):
     o["ep"] = [a, b if b is not None else a] if a is not None else None
     refs = []
     for i in range(1, 13):
-        t, u = text(get(f"Riferimento {i}")), text(get(f"Link {i}"))
+        t, u = text(get(f"Riferimento {i}")), text(get(f"Link {i}")).strip("<> ")
         if u:
             refs.append([t or u, u])
     o["refs"] = refs
     # Immagini: un campo allegati "Immagini" in Airtable, se c'è; altrimenti i file già nel repository.
     imgs = []
-    att = get("Immagini")
-    if isinstance(att, list) and att:
+    global MANIFEST
+    if MANIFEST is None:
+        MANIFEST = load_manifest()
+    # Il campo allegati può chiamarsi "Immagini" oppure "File immagini".
+    att = next((v for v in (get("Immagini"), get("File immagini"))
+                if isinstance(v, list) and v and isinstance(v[0], dict) and v[0].get("url")), None)
+    if att:
         for n, a_ in enumerate(att, 1):
-            ext = (a_.get("filename", "").rsplit(".", 1)[-1] or "jpg").lower()
-            dest = IMG / f"{oid}_{n}.{ext}"
-            download(a_["url"], dest)
+            dest = IMG / f"{oid}_{n}.jpg"
+            key = a_.get("id") or a_.get("filename")
+            if MANIFEST.get(dest.name) != key or not dest.exists():
+                download(a_["url"], dest)
+                MANIFEST[dest.name] = key
+                if n == 1:
+                    make_thumb(dest, IMG / "thumb" / f"{oid}.jpg")
             imgs.append(f"img/{dest.name}")
-        th = (att[0].get("thumbnails") or {}).get("large")
-        if th:
-            download(th["url"], IMG / "thumb" / f"{oid}.jpg")
     else:
         for name in [x.strip() for x in text(get("File immagini")).split(",") if x.strip()]:
             if (IMG / name).exists():
                 imgs.append(f"img/{name}")
             else:
                 print(f"attenzione: {oid} cita l’immagine {name}, che non è nella cartella img/", file=sys.stderr)
+    if not imgs:
+        # Nessun nome nella colonna "File immagini": uso i file della cartella img/ che iniziano con l'ID (es. YF01_1.jpg).
+        found = [p_ for p_ in IMG.glob(f"{oid}_*") if p_.is_file() and re.fullmatch(rf"{oid}_\d+\.\w+", p_.name)]
+        found.sort(key=lambda p_: int(re.search(r"_(\d+)\.", p_.name).group(1)))
+        imgs = [f"img/{p_.name}" for p_ in found]
     o["imgs"] = imgs
     if imgs and not (IMG / "thumb" / f"{oid}.jpg").exists():
         make_thumb(ROOT / imgs[0], IMG / "thumb" / f"{oid}.jpg")
@@ -193,6 +224,8 @@ def main():
         return
     else:
         rows = fetch_records()
+        cols = sorted({k for r in rows for k in r})
+        print(f"{len(rows)} righe lette da Airtable. Colonne: " + ", ".join(cols))
     objs = sorted(filter(None, (to_object(r) for r in rows)), key=order)
     ids = [o["id"] for o in objs]
     dup = {i for i in ids if ids.count(i) > 1}
@@ -210,6 +243,8 @@ def main():
     txt = json.dumps(data, ensure_ascii=False, indent=1)
     (ROOT / "data.json").write_text(txt + "\n", encoding="utf-8")
     (ROOT / "data.js").write_text("window.CM_DATA = " + txt + ";\n", encoding="utf-8")
+    if MANIFEST:
+        (IMG / "airtable.json").write_text(json.dumps(MANIFEST, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(f"{len(objs)} oggetti scritti in data.json e data.js")
 
 
