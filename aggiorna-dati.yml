@@ -1,0 +1,64 @@
+# Legge la tabella Airtable, aggiorna data.json / data.js e pubblica il sito su GitHub Pages.
+# Parte ogni notte, a ogni modifica del repository e a mano (Actions → "Aggiorna i dati da Airtable" → Run workflow).
+name: Aggiorna i dati da Airtable
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # ogni notte alle 2:17 UTC (3:17 in Italia d'inverno)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa Pillow (per le miniature delle immagini)
+        run: pip install pillow
+
+      - name: Leggi Airtable
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+          AIRTABLE_BASE_ID: ${{ vars.AIRTABLE_BASE_ID }}
+          AIRTABLE_TABLE: ${{ vars.AIRTABLE_TABLE }}
+          AIRTABLE_VIEW: ${{ vars.AIRTABLE_VIEW }}
+        run: python scripts/airtable_to_json.py
+
+      - name: Salva i dati nel repository (solo se sono cambiati)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json data.js img
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica nei dati."
+          else
+            git commit -m "Dati aggiornati da Airtable"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
