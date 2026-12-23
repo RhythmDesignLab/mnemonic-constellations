@@ -55,14 +55,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Almanac",
-     "https://en.wikipedia.org/wiki/Almanac"
+     "<https://en.wikipedia.org/wiki/Almanac>"
     ]
    ],
-   "imgs": [
-    "img/YF01_1.jpg",
-    "img/YF01_2.jpg"
-   ],
-   "node": "img/thumb/YF01.jpg"
+   "imgs": []
   },
   {
    "id": "YF02",
@@ -117,11 +113,7 @@ window.CM_DATA = {
     1920
    ],
    "refs": [],
-   "imgs": [
-    "img/YF02_1.jpg",
-    "img/YF02_2.jpg"
-   ],
-   "node": "img/thumb/YF02.jpg"
+   "imgs": []
   },
   {
    "id": "YF03",
@@ -170,11 +162,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF03_1.jpg",
-    "img/YF03_2.jpg"
-   ],
-   "node": "img/thumb/YF03.jpg"
+   "imgs": []
   },
   {
    "id": "YF04",
@@ -230,18 +218,14 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Concentration (card game)",
-     "https://en.wikipedia.org/wiki/Concentration_(card_game)"
+     "<https://en.wikipedia.org/wiki/Concentration_(card_game)>"
     ],
     [
      "UniRSM – Progetti per la valorizzazione del Fondo Young",
-     "https://www.unirsm.sm/biblioteca-universitaria/fondi-librari/fondo-young/valorizzazione-fondo/"
+     "<https://www.unirsm.sm/biblioteca-universitaria/fondi-librari/fondo-young/valorizzazione-fondo/>"
     ]
    ],
-   "imgs": [
-    "img/YF04_1.jpg",
-    "img/YF04_2.jpg"
-   ],
-   "node": "img/thumb/YF04.jpg"
+   "imgs": []
   },
   {
    "id": "YF05",
@@ -294,11 +278,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF05_1.jpg",
-    "img/YF05_2.jpg"
-   ],
-   "node": "img/thumb/YF05.jpg"
+   "imgs": []
   },
   {
    "id": "YF06",
@@ -349,18 +329,14 @@ window.CM_DATA = {
    "refs": [
     [
      "Mental Floss – Mark Twain invented a board game called Memory Builder",
-     "https://www.mentalfloss.com/article/28692/mark-twain-invented-board-game-called-memory-builder"
+     "<https://www.mentalfloss.com/article/28692/mark-twain-invented-board-game-called-memory-builder>"
     ],
     [
      "American Heritage – Twain’s Game",
-     "https://americanheritage.com/twains-game"
+     "<https://americanheritage.com/twains-game>"
     ]
    ],
-   "imgs": [
-    "img/YF06_1.jpg",
-    "img/YF06_2.jpg"
-   ],
-   "node": "img/thumb/YF06.jpg"
+   "imgs": []
   },
   {
    "id": "YF07",
@@ -415,11 +391,7 @@ window.CM_DATA = {
     1958
    ],
    "refs": [],
-   "imgs": [
-    "img/YF07_1.jpg",
-    "img/YF07_2.jpg"
-   ],
-   "node": "img/thumb/YF07.jpg"
+   "imgs": []
   },
   {
    "id": "YF08",
@@ -473,18 +445,14 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Harry Lorayne",
-     "https://en.wikipedia.org/wiki/Harry_Lorayne"
+     "<https://en.wikipedia.org/wiki/Harry_Lorayne>"
     ],
     [
      "Wikipedia – Mnemonic peg system",
-     "https://en.wikipedia.org/wiki/Mnemonic_peg_system"
+     "<https://en.wikipedia.org/wiki/Mnemonic_peg_system>"
     ]
    ],
-   "imgs": [
-    "img/YF08_1.jpg",
-    "img/YF08_2.jpg"
-   ],
-   "node": "img/thumb/YF08.jpg"
+   "imgs": []
   },
   {
    "id": "YF09",
@@ -537,14 +505,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Concentration (card game)",
-     "https://en.wikipedia.org/wiki/Concentration_(card_game)"
+     "<https://en.wikipedia.org/wiki/Concentration_(card_game)>"
     ]
    ],
-   "imgs": [
-    "img/YF09_1.jpg",
-    "img/YF09_2.jpg"
-   ],
-   "node": "img/thumb/YF09.jpg"
+   "imgs": []
   },
   {
    "id": "YF10",
@@ -597,14 +561,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Concentration (card game)",
-     "https://en.wikipedia.org/wiki/Concentration_(card_game)"
+     "<https://en.wikipedia.org/wiki/Concentration_(card_game)>"
     ]
    ],
-   "imgs": [
-    "img/YF10_1.jpg",
-    "img/YF10_2.jpg"
-   ],
-   "node": "img/thumb/YF10.jpg"
+   "imgs": []
   },
   {
    "id": "YF11",
@@ -654,11 +614,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF11_1.jpg",
-    "img/YF11_2.jpg"
-   ],
-   "node": "img/thumb/YF11.jpg"
+   "imgs": []
   },
   {
    "id": "YF12",
@@ -708,11 +664,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF12_1.jpg",
-    "img/YF12_2.jpg"
-   ],
-   "node": "img/thumb/YF12.jpg"
+   "imgs": []
   },
   {
    "id": "YF13",
@@ -763,14 +715,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Mnemonic link system",
-     "https://en.wikipedia.org/wiki/Mnemonic_link_system"
+     "<https://en.wikipedia.org/wiki/Mnemonic_link_system>"
     ]
    ],
-   "imgs": [
-    "img/YF13_1.jpg",
-    "img/YF13_2.jpg"
-   ],
-   "node": "img/thumb/YF13.jpg"
+   "imgs": []
   },
   {
    "id": "YF14",
@@ -820,11 +768,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF14_1.jpg",
-    "img/YF14_2.jpg"
-   ],
-   "node": "img/thumb/YF14.jpg"
+   "imgs": []
   },
   {
    "id": "YF15",
@@ -879,14 +823,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Kalanag (magician)",
-     "https://en.wikipedia.org/wiki/Kalanag_(magician)"
+     "<https://en.wikipedia.org/wiki/Kalanag_(magician)>"
     ]
    ],
-   "imgs": [
-    "img/YF15_1.jpg",
-    "img/YF15_2.jpg"
-   ],
-   "node": "img/thumb/YF15.jpg"
+   "imgs": []
   },
   {
    "id": "YF16",
@@ -938,11 +878,7 @@ window.CM_DATA = {
     1948
    ],
    "refs": [],
-   "imgs": [
-    "img/YF16_1.jpg",
-    "img/YF16_2.jpg"
-   ],
-   "node": "img/thumb/YF16.jpg"
+   "imgs": []
   },
   {
    "id": "YF17",
@@ -992,11 +928,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF17_1.jpg",
-    "img/YF17_2.jpg"
-   ],
-   "node": "img/thumb/YF17.jpg"
+   "imgs": []
   },
   {
    "id": "YF18",
@@ -1048,14 +980,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Mobile (sculpture)",
-     "https://en.wikipedia.org/wiki/Mobile_(sculpture)"
+     "<https://en.wikipedia.org/wiki/Mobile_(sculpture)>"
     ]
    ],
-   "imgs": [
-    "img/YF18_1.jpg",
-    "img/YF18_2.jpg"
-   ],
-   "node": "img/thumb/YF18.jpg"
+   "imgs": []
   },
   {
    "id": "YF19",
@@ -1107,11 +1035,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF19_1.jpg",
-    "img/YF19_2.jpg"
-   ],
-   "node": "img/thumb/YF19.jpg"
+   "imgs": []
   },
   {
    "id": "YF20",
@@ -1160,11 +1084,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF20_1.jpg",
-    "img/YF20_2.jpg"
-   ],
-   "node": "img/thumb/YF20.jpg"
+   "imgs": []
   },
   {
    "id": "YF21",
@@ -1217,11 +1137,7 @@ window.CM_DATA = {
     1970
    ],
    "refs": [],
-   "imgs": [
-    "img/YF21_1.jpg",
-    "img/YF21_2.jpg"
-   ],
-   "node": "img/thumb/YF21.jpg"
+   "imgs": []
   },
   {
    "id": "YF22",
@@ -1275,11 +1191,7 @@ window.CM_DATA = {
     2000
    ],
    "refs": [],
-   "imgs": [
-    "img/YF22_1.jpg",
-    "img/YF22_2.jpg"
-   ],
-   "node": "img/thumb/YF22.jpg"
+   "imgs": []
   },
   {
    "id": "YF23",
@@ -1336,14 +1248,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Frances Ridley Havergal",
-     "https://en.wikipedia.org/wiki/Frances_Ridley_Havergal"
+     "<https://en.wikipedia.org/wiki/Frances_Ridley_Havergal>"
     ]
    ],
-   "imgs": [
-    "img/YF23_1.jpg",
-    "img/YF23_2.jpg"
-   ],
-   "node": "img/thumb/YF23.jpg"
+   "imgs": []
   },
   {
    "id": "YF24",
@@ -1399,18 +1307,14 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Matteo Ricci",
-     "https://en.wikipedia.org/wiki/Matteo_Ricci"
+     "<https://en.wikipedia.org/wiki/Matteo_Ricci>"
     ],
     [
      "Wikipedia – Method of loci",
-     "https://en.wikipedia.org/wiki/Method_of_loci"
+     "<https://en.wikipedia.org/wiki/Method_of_loci>"
     ]
    ],
-   "imgs": [
-    "img/YF24_1.jpg",
-    "img/YF24_2.jpg"
-   ],
-   "node": "img/thumb/YF24.jpg"
+   "imgs": []
   },
   {
    "id": "YF25",
@@ -1465,13 +1369,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Magic Slate",
-     "https://en.wikipedia.org/wiki/Magic_Slate"
+     "<https://en.wikipedia.org/wiki/Magic_Slate>"
     ]
    ],
-   "imgs": [
-    "img/YF25_1.jpg"
-   ],
-   "node": "img/thumb/YF25.jpg"
+   "imgs": []
   },
   {
    "id": "YF26",
@@ -1524,11 +1425,7 @@ window.CM_DATA = {
     1971
    ],
    "refs": [],
-   "imgs": [
-    "img/YF26_1.jpg",
-    "img/YF26_2.jpg"
-   ],
-   "node": "img/thumb/YF26.jpg"
+   "imgs": []
   },
   {
    "id": "YF27",
@@ -1584,14 +1481,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Mnemonic peg system",
-     "https://en.wikipedia.org/wiki/Mnemonic_peg_system"
+     "<https://en.wikipedia.org/wiki/Mnemonic_peg_system>"
     ]
    ],
-   "imgs": [
-    "img/YF27_1.jpg",
-    "img/YF27_2.jpg"
-   ],
-   "node": "img/thumb/YF27.jpg"
+   "imgs": []
   },
   {
    "id": "YF28",
@@ -1643,11 +1536,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF28_1.jpg",
-    "img/YF28_2.jpg"
-   ],
-   "node": "img/thumb/YF28.jpg"
+   "imgs": []
   },
   {
    "id": "YF29",
@@ -1702,11 +1591,7 @@ window.CM_DATA = {
     1979
    ],
    "refs": [],
-   "imgs": [
-    "img/YF29_1.jpg",
-    "img/YF29_2.jpg"
-   ],
-   "node": "img/thumb/YF29.jpg"
+   "imgs": []
   },
   {
    "id": "YF30",
@@ -1758,11 +1643,7 @@ window.CM_DATA = {
     1960
    ],
    "refs": [],
-   "imgs": [
-    "img/YF30_1.jpg",
-    "img/YF30_2.jpg"
-   ],
-   "node": "img/thumb/YF30.jpg"
+   "imgs": []
   },
   {
    "id": "YF31",
@@ -1815,10 +1696,7 @@ window.CM_DATA = {
     1970
    ],
    "refs": [],
-   "imgs": [
-    "img/YF31_1.jpg"
-   ],
-   "node": "img/thumb/YF31.jpg"
+   "imgs": []
   },
   {
    "id": "YF32",
@@ -1872,11 +1750,7 @@ window.CM_DATA = {
     1952
    ],
    "refs": [],
-   "imgs": [
-    "img/YF32_1.jpg",
-    "img/YF32_2.jpg"
-   ],
-   "node": "img/thumb/YF32.jpg"
+   "imgs": []
   },
   {
    "id": "YF33",
@@ -1932,14 +1806,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Mnemonic peg system",
-     "https://en.wikipedia.org/wiki/Mnemonic_peg_system"
+     "<https://en.wikipedia.org/wiki/Mnemonic_peg_system>"
     ]
    ],
-   "imgs": [
-    "img/YF33_1.jpg",
-    "img/YF33_2.jpg"
-   ],
-   "node": "img/thumb/YF33.jpg"
+   "imgs": []
   },
   {
    "id": "YF34",
@@ -1993,11 +1863,7 @@ window.CM_DATA = {
     1951
    ],
    "refs": [],
-   "imgs": [
-    "img/YF34_1.jpg",
-    "img/YF34_2.jpg"
-   ],
-   "node": "img/thumb/YF34.jpg"
+   "imgs": []
   },
   {
    "id": "YF35",
@@ -2048,11 +1914,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF35_1.jpg",
-    "img/YF35_2.jpg"
-   ],
-   "node": "img/thumb/YF35.jpg"
+   "imgs": []
   },
   {
    "id": "YF36",
@@ -2107,11 +1969,7 @@ window.CM_DATA = {
     1969
    ],
    "refs": [],
-   "imgs": [
-    "img/YF36_1.jpg",
-    "img/YF36_2.jpg"
-   ],
-   "node": "img/thumb/YF36.jpg"
+   "imgs": []
   },
   {
    "id": "YF37",
@@ -2162,10 +2020,7 @@ window.CM_DATA = {
    },
    "ep": null,
    "refs": [],
-   "imgs": [
-    "img/YF37_1.jpg"
-   ],
-   "node": "img/thumb/YF37.jpg"
+   "imgs": []
   },
   {
    "id": "YF38",
@@ -2221,11 +2076,7 @@ window.CM_DATA = {
     1900
    ],
    "refs": [],
-   "imgs": [
-    "img/YF38_1.jpg",
-    "img/YF38_2.jpg"
-   ],
-   "node": "img/thumb/YF38.jpg"
+   "imgs": []
   },
   {
    "id": "YF39",
@@ -2280,14 +2131,10 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Magic Slate",
-     "https://en.wikipedia.org/wiki/Magic_Slate"
+     "<https://en.wikipedia.org/wiki/Magic_Slate>"
     ]
    ],
-   "imgs": [
-    "img/YF39_1.jpg",
-    "img/YF39_2.jpg"
-   ],
-   "node": "img/thumb/YF39.jpg"
+   "imgs": []
   },
   {
    "id": "YF40",
@@ -2341,11 +2188,7 @@ window.CM_DATA = {
     2000
    ],
    "refs": [],
-   "imgs": [
-    "img/YF40_1.jpg",
-    "img/YF40_2.jpg"
-   ],
-   "node": "img/thumb/YF40.jpg"
+   "imgs": []
   },
   {
    "id": "EX01",
@@ -2401,11 +2244,11 @@ window.CM_DATA = {
    "refs": [
     [
      "List of Physical Visualizations – Yakama Time Ball",
-     "https://dataphys.org/list/yakama-time-ball/"
+     "<https://dataphys.org/list/yakama-time-ball/>"
     ],
     [
      "tDAR – Time Ball: a Story of the Yakima People and the Land",
-     "https://core.tdar.org/document/133736/time-ball-a-story-of-the-yakima-people-and-the-land"
+     "<https://core.tdar.org/document/133736/time-ball-a-story-of-the-yakima-people-and-the-land>"
     ]
    ],
    "imgs": []
@@ -2467,21 +2310,18 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Ammassalik wooden maps",
-     "https://en.wikipedia.org/wiki/Ammassalik_wooden_maps"
+     "<https://en.wikipedia.org/wiki/Ammassalik_wooden_maps>"
     ],
     [
      "Wikipedia – Marshall Islands stick chart",
-     "https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart"
+     "<https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart>"
     ],
     [
      "NKA – Mapping Nunaat (ArcGIS StoryMaps)",
-     "https://storymaps.arcgis.com/stories/b6250ff800c84550bea540aef7ce35cd"
+     "<https://storymaps.arcgis.com/stories/b6250ff800c84550bea540aef7ce35cd>"
     ]
    ],
-   "imgs": [
-    "img/EX02_1.jpg"
-   ],
-   "node": "img/thumb/EX02.jpg"
+   "imgs": []
   },
   {
    "id": "EX03",
@@ -2540,11 +2380,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Basic life support",
-     "https://en.wikipedia.org/wiki/Basic_life_support"
+     "<https://en.wikipedia.org/wiki/Basic_life_support>"
     ],
     [
      "Panchal et al. (2020), Circulation – AHA Guidelines",
-     "https://doi.org/10.1161/CIR.0000000000000916"
+     "<https://doi.org/10.1161/CIR.0000000000000916>"
     ]
    ],
    "imgs": []
@@ -2605,11 +2445,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Quentin Bachelot – tot·m",
-     "https://www.qbachelotdesigns.com/totm"
+     "<https://www.qbachelotdesigns.com/totm>"
     ],
     [
      "ECA Graduate Show 2024 – tot·m",
-     "https://www.2024.graduateshow.eca.ed.ac.uk/node/4949"
+     "<https://www.2024.graduateshow.eca.ed.ac.uk/node/4949>"
     ]
    ],
    "imgs": []
@@ -2671,11 +2511,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Quipu",
-     "https://en.wikipedia.org/wiki/Quipu"
+     "<https://en.wikipedia.org/wiki/Quipu>"
     ],
     [
      "List of Physical Visualizations – Peruvian Quipus",
-     "https://dataphys.org/list/peruvian-quipus/"
+     "<https://dataphys.org/list/peruvian-quipus/>"
     ]
    ],
    "imgs": []
@@ -2736,11 +2576,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Wampum",
-     "https://en.wikipedia.org/wiki/Wampum"
+     "<https://en.wikipedia.org/wiki/Wampum>"
     ],
     [
      "Wikipedia – Two Row Wampum Treaty",
-     "https://en.wikipedia.org/wiki/Two_Row_Wampum_Treaty"
+     "<https://en.wikipedia.org/wiki/Two_Row_Wampum_Treaty>"
     ]
    ],
    "imgs": []
@@ -2802,11 +2642,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Thaumatrope",
-     "https://en.wikipedia.org/wiki/Thaumatrope"
+     "<https://en.wikipedia.org/wiki/Thaumatrope>"
     ],
     [
      "Wikipedia – Optical toys",
-     "https://en.wikipedia.org/wiki/Optical_toys"
+     "<https://en.wikipedia.org/wiki/Optical_toys>"
     ]
    ],
    "imgs": []
@@ -2870,17 +2710,14 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Lukasa",
-     "https://en.wikipedia.org/wiki/Lukasa"
+     "<https://en.wikipedia.org/wiki/Lukasa>"
     ],
     [
      "Wikipedia – Luba art",
-     "https://en.wikipedia.org/wiki/Luba_art"
+     "<https://en.wikipedia.org/wiki/Luba_art>"
     ]
    ],
-   "imgs": [
-    "img/EX08_1.jpg"
-   ],
-   "node": "img/thumb/EX08.jpg"
+   "imgs": []
   },
   {
    "id": "EX09",
@@ -2937,17 +2774,14 @@ window.CM_DATA = {
    "refs": [
     [
      "Francesco Franchi – Memory Palace",
-     "https://www.francescofranchi.com/memory-palace"
+     "<https://www.francescofranchi.com/memory-palace>"
     ],
     [
      "V&A – Sky Arts Ignition: Memory Palace",
-     "https://www.vam.ac.uk/content/exhibitions/exhibition-sky-arts-ignition-memory-palace/about-the-exhibition"
+     "<https://www.vam.ac.uk/content/exhibitions/exhibition-sky-arts-ignition-memory-palace/about-the-exhibition>"
     ]
    ],
-   "imgs": [
-    "img/EX09_1.jpg"
-   ],
-   "node": "img/thumb/EX09.jpg"
+   "imgs": []
   },
   {
    "id": "EX10",
@@ -3007,15 +2841,15 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Songline",
-     "https://en.wikipedia.org/wiki/Songline"
+     "<https://en.wikipedia.org/wiki/Songline>"
     ],
     [
      "National Museum of Australia – Songlines: Tracking the Seven Sisters",
-     "https://www.nma.gov.au/exhibitions/songlines"
+     "<https://www.nma.gov.au/exhibitions/songlines>"
     ],
     [
      "ANU – Alive with the Dreaming: Songlines of the Western Desert",
-     "https://researchportalplus.anu.edu.au/en/projects/alive-with-the-dreaming-songlines-of-the-western-desert/"
+     "<https://researchportalplus.anu.edu.au/en/projects/alive-with-the-dreaming-songlines-of-the-western-desert/>"
     ]
    ],
    "imgs": []
@@ -3075,7 +2909,7 @@ window.CM_DATA = {
    "refs": [
     [
      "AMNH – Cosmic Pathway",
-     "https://www.amnh.org/exhibitions/permanent/cosmic-pathway"
+     "<https://www.amnh.org/exhibitions/permanent/cosmic-pathway>"
     ]
    ],
    "imgs": []
@@ -3136,11 +2970,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Mark Twain Studies – Visions of History at Quarry Farm",
-     "https://marktwainstudies.com/quarry-farm-testimonials/visions-of-history-at-quarry-farm-a-quarry-farm-testimonial/"
+     "<https://marktwainstudies.com/quarry-farm-testimonials/visions-of-history-at-quarry-farm-a-quarry-farm-testimonial/>"
     ],
     [
      "Mental Floss – Mark Twain invented a board game called Memory Builder",
-     "https://www.mentalfloss.com/article/28692/mark-twain-invented-board-game-called-memory-builder"
+     "<https://www.mentalfloss.com/article/28692/mark-twain-invented-board-game-called-memory-builder>"
     ]
    ],
    "imgs": []
@@ -3203,15 +3037,15 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Sacro Monte di Varallo",
-     "https://en.wikipedia.org/wiki/Sacro_Monte_di_Varallo"
+     "<https://en.wikipedia.org/wiki/Sacro_Monte_di_Varallo>"
     ],
     [
      "Wikipedia – Cappelle del Sacro Monte di Varallo",
-     "https://it.wikipedia.org/wiki/Cappelle_del_Sacro_Monte_di_Varallo"
+     "<https://it.wikipedia.org/wiki/Cappelle_del_Sacro_Monte_di_Varallo>"
     ],
     [
      "Wikipedia – Sacri Monti of Piedmont and Lombardy",
-     "https://en.wikipedia.org/wiki/Sacri_Monti_of_Piedmont_and_Lombardy"
+     "<https://en.wikipedia.org/wiki/Sacri_Monti_of_Piedmont_and_Lombardy>"
     ]
    ],
    "imgs": []
@@ -3273,11 +3107,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Wikipedia – Beating the bounds",
-     "https://en.wikipedia.org/wiki/Beating_the_bounds"
+     "<https://en.wikipedia.org/wiki/Beating_the_bounds>"
     ],
     [
      "Wikipedia – Bristol perambulation",
-     "https://en.wikipedia.org/wiki/Bristol_perambulation"
+     "<https://en.wikipedia.org/wiki/Bristol_perambulation>"
     ]
    ],
    "imgs": []
@@ -3337,11 +3171,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Fuller, Trudgett, Norris, Anderson (2014), Star Maps and Travelling to Ceremonies",
-     "https://arxiv.org/abs/1406.7456"
+     "<https://arxiv.org/abs/1406.7456>"
     ],
     [
      "Norris & Harney (2014), Songlines and Navigation in Wardaman and other Aboriginal Cultures",
-     "https://arxiv.org/abs/1404.2361"
+     "<https://arxiv.org/abs/1404.2361>"
     ]
    ],
    "imgs": []
@@ -3404,17 +3238,14 @@ window.CM_DATA = {
    "refs": [
     [
      "Urania’s Mirror (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Urania%27s_Mirror"
+     "<https://en.wikipedia.org/wiki/Urania%27s_Mirror>"
     ],
     [
      "Treasures of the RAS: Urania’s Mirror",
-     "https://www.ras.ac.uk/library/treasures-of-the-ras/2428-treasures-of-the-ras-urania-s-mirror"
+     "<https://www.ras.ac.uk/library/treasures-of-the-ras/2428-treasures-of-the-ras-urania-s-mirror>"
     ]
    ],
-   "imgs": [
-    "img/EX16_1.jpg"
-   ],
-   "node": "img/thumb/EX16.jpg",
+   "imgs": [],
    "credit": {
     "pre": "Immagine: Sidney Hall, Urania’s Mirror, tav. 1 «Draco and Ursa Minor» (Wikimedia Commons). Restauro di ",
     "name": "Adam Cuerden",
@@ -3480,11 +3311,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Crux (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Crux"
+     "<https://en.wikipedia.org/wiki/Crux>"
     ],
     [
      "Te Ara: Navigating by the Southern Cross",
-     "https://teara.govt.nz/en/diagram/7486/navigating-by-the-southern-cross"
+     "<https://teara.govt.nz/en/diagram/7486/navigating-by-the-southern-cross>"
     ]
    ],
    "imgs": []
@@ -3544,11 +3375,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Gallica (BnF)",
-     "https://gallica.bnf.fr/ark:/12148/bpt6k6100194v"
+     "<https://gallica.bnf.fr/ark:/12148/bpt6k6100194v>"
     ],
     [
      "Europeana",
-     "https://www.europeana.eu/item/794/ark__12148_bpt6k6100194v"
+     "<https://www.europeana.eu/item/794/ark__12148_bpt6k6100194v>"
     ]
    ],
    "imgs": []
@@ -3611,7 +3442,7 @@ window.CM_DATA = {
    "refs": [
     [
      "Art UK",
-     "https://artuk.org/discover/artworks/mnemonic-device-1099542"
+     "<https://artuk.org/discover/artworks/mnemonic-device-1099542>"
     ]
    ],
    "imgs": []
@@ -3674,11 +3505,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Europeana",
-     "https://www.europeana.eu/item/9200517/ark__12148_btv1b53035378g"
+     "<https://www.europeana.eu/item/9200517/ark__12148_btv1b53035378g>"
     ],
     [
      "Gallica (BnF)",
-     "https://gallica.bnf.fr/ark:/12148/btv1b53035378g"
+     "<https://gallica.bnf.fr/ark:/12148/btv1b53035378g>"
     ]
    ],
    "imgs": []
@@ -3741,11 +3572,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Europeana",
-     "https://www.europeana.eu/item/794/ark__12148_bpt6k5434575g"
+     "<https://www.europeana.eu/item/794/ark__12148_bpt6k5434575g>"
     ],
     [
      "Gallica (BnF)",
-     "https://gallica.bnf.fr/ark:/12148/bpt6k5434575g"
+     "<https://gallica.bnf.fr/ark:/12148/bpt6k5434575g>"
     ]
    ],
    "imgs": []
@@ -3808,11 +3639,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Gallica (BnF)",
-     "https://gallica.bnf.fr/ark:/12148/bpt6k1176956"
+     "<https://gallica.bnf.fr/ark:/12148/bpt6k1176956>"
     ],
     [
      "Gregor von Feinaigle (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Gregor_von_Feinaigle"
+     "<https://en.wikipedia.org/wiki/Gregor_von_Feinaigle>"
     ]
    ],
    "imgs": []
@@ -3875,11 +3706,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Gallica (BnF)",
-     "https://gallica.bnf.fr/ark:/12148/bpt6k134302p"
+     "<https://gallica.bnf.fr/ark:/12148/bpt6k134302p>"
     ],
     [
      "Europeana (esemplare di Tolosa, 1917)",
-     "https://www.europeana.eu/item/794/ark__12148_bpt6k5340429p"
+     "<https://www.europeana.eu/item/794/ark__12148_bpt6k5340429p>"
     ]
    ],
    "imgs": []
@@ -3937,11 +3768,11 @@ window.CM_DATA = {
    "refs": [
     [
      "Vygotskij (1930), The Instrumental Method in Psychology",
-     "https://www.marxists.org/archive/vygotsky/works/1930/instrumental.htm"
+     "<https://www.marxists.org/archive/vygotsky/works/1930/instrumental.htm>"
     ],
     [
      "Shanon (1990), The knot in the handkerchief",
-     "https://benjamins.com/online/emetbib/publications/9914"
+     "<https://benjamins.com/online/emetbib/publications/9914>"
     ]
    ],
    "imgs": []
