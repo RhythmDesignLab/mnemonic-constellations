@@ -933,7 +933,7 @@ function renderPanel() {
       </dl>
       <h3>${esc(T("coding"))}</h3>
       <div class="codes">${codes}</div>
-      ${o.mot ? `<p class="mot" style="margin-top:10px">${esc(F(o, "mot"))}${o.conf ? ` · ${esc(T("confidence"))} ${esc(F(o, "conf"))}` : ""}</p>` : ""}
+      ${o.mot ? `<p class="mot" style="margin-top:10px">${esc(F(o, "mot"))}</p>` : ""}
       <h3>${esc(T("nearest", state.axis === "all" ? T("allAxesLower") : AXES.find(a => a.k === state.axis).full))}</h3>
       <div class="olist">${near.map(n => `<button data-id="${n.x.id}">${objThumb(n.x)}<span class="nm">${esc(F(n.x, "nome"))}</span><span class="sc">${T("dec", n.s)}</span></button>`).join("")}</div>
       <h3>${esc(T("record"))}</h3>
