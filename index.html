@@ -367,19 +367,11 @@ g.node.match .ring { stroke-width: 2.8px; }
       </div>
     </div>
     </div>
-    <h3 data-i18n="dataHead">Dati</h3>
-    <p><button class="textbtn" id="xlsxbtn" data-i18n="xlsxBtn">Scarica il database (Excel)</button> <span id="xlsxmsg" class="mot" aria-live="polite"></span></p>
-    <p><button class="textbtn" id="exportbtn" data-i18n="exportBtn">Scarica il database (CSV)</button> <span id="csvmsg" class="mot" aria-live="polite"></span></p>
-    <p><button class="textbtn" id="imgbtn" data-i18n="imgBtn">Scarica le immagini (ZIP)</button> <span id="imgmsg" class="mot" aria-live="polite"></span></p>
-    <div id="exportbox" hidden>
-      <textarea id="exporttxt" readonly rows="8" aria-labelledby="exportbtn" style="width:100%;box-sizing:border-box;font:12px/1.4 ui-monospace,Menlo,monospace;border:1px solid var(--line);border-radius:6px;padding:8px;background:var(--bg);color:var(--fg)"></textarea>
-      <p><button class="textbtn" id="copybtn" data-i18n="copyBtn">Copia</button> <span id="copymsg" class="mot" aria-live="polite"></span></p>
-    </div>
   </div>
 </dialog>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
-<script src="data.js"></script>
+<script>/* carica sempre i dati più recenti */ document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');</script>
 <script>
 const UPD = (window.CM_DATA && /^\d{4}-\d{2}-\d{2}$/.test(window.CM_DATA.updated || "")) ? window.CM_DATA.updated.split("-").reverse().join("/") : "";
 const DATA = { objects: (window.CM_DATA && window.CM_DATA.objects) || [], defs: {"Sensory Memory": {"axis": "Tipi di memoria", "en": "Sensory Memory", "def_": "Memoria sensoriale (Atkinson & Shiffrin, 1968; Cognitive Atlas)."}, "Short-Term Memory": {"axis": "Tipi di memoria", "en": "Short-Term Memory", "def_": "Memoria a breve termine."}, "LTM-Declarative": {"axis": "Tipi di memoria", "en": "Long-Term Memory – Declarative Memory", "def_": "Memoria degli eventi della propria vita e/o delle conoscenze."}, "LTM-Nondeclarative": {"axis": "Tipi di memoria", "en": "Long-Term Memory – Nondeclarative Memory", "def_": "Memoria implicita di abilità motorie o cognitive automatizzate."}, "LTM-Prospective": {"axis": "Tipi di memoria", "en": "Long-Term Memory – Prospective Memory", "def_": "Memoria che permette di ricordarsi di compiere un'azione pianificata."}, "Ordine": {"axis": "Principio organizzativo", "en": "Order", "def_": "Il ricordo è sostenuto dalla posizione degli elementi in una sequenza numerica, alfabetica, spaziale o temporale (Yates)."}, "Associazione": {"axis": "Principio organizzativo", "en": "Association", "def_": "Il richiamo si fonda sul legame con contenuti familiari o emotivamente significativi (immagini, concetti, esperienze, luoghi)."}, "Modalità sensoriali": {"axis": "Meccanismi attivanti prevalenti", "en": "Sensory modalities", "def_": "Qualità percettive dell'oggetto (materiali, texture, suono, colore) che sollecitano il ricordo tramite l'esperienza corporea."}, "Strutture formali": {"axis": "Meccanismi attivanti prevalenti", "en": "Formal structures", "def_": "Aspetti compositivi e geometrici che organizzano la percezione (ritmo, ripetizione, sequenza, serialità, pattern spaziali)."}, "Strategie simboliche": {"axis": "Meccanismi attivanti prevalenti", "en": "Symbolic strategies", "def_": "Segni, immagini o elementi figurativi che rimandano a contenuti culturalmente condivisi."}, "Inscritta nell'oggetto": {"axis": "Localizzazione del contenuto mnestico", "en": "Embedded in the object", "def_": "La memoria è materialmente iscritta nell'oggetto."}, "Interiorizzata nel soggetto": {"axis": "Localizzazione del contenuto mnestico", "en": "Embedded in the subject", "def_": "L'oggetto rimanda a contenuti interiorizzati nel soggetto."}, "Distribuita": {"axis": "Localizzazione del contenuto mnestico", "en": "Distributed", "def_": "Il significato emerge dalla relazione tra oggetto, soggetto e contesto d'uso."}, "Emergente": {"axis": "Agency mnemonica prevalente", "en": "Emerging", "def_": "Il ricordo si lega a una caratteristica dell'oggetto in modo non intenzionale."}, "Guidata": {"axis": "Agency mnemonica prevalente", "en": "Guided", "def_": "L'artefatto orienta il ricordo con elementi evocativi senza determinarne rigidamente il significato; lo stimolo avvia direttamente il ricordo."}, "Prescritta": {"axis": "Agency mnemonica prevalente", "en": "Prescribed", "def_": "Il ricordo è dichiarato nella forma dell'oggetto (data incisa, nome, istruzioni esplicite)."}, "Negoziata": {"axis": "Agency mnemonica prevalente", "en": "Negotiated", "def_": "Processo strutturato di co-costruzione: la persona attraversa un sistema di segni decodificato progressivamente."}, "Puntuale": {"axis": "Temporalità d’uso prevalente", "en": "Punctual", "def_": "Uso legato a un singolo momento o evento."}, "Continuativa": {"axis": "Temporalità d’uso prevalente", "en": "Continuous", "def_": "Uso o presenza costante nel tempo."}, "Periodica": {"axis": "Temporalità d’uso prevalente", "en": "Periodical", "def_": "Uso ricorrente a intervalli (consultazione, esercizio, ricorrenza)."}, "Individuale": {"axis": "Scala d’uso", "en": "Individual", "def_": "Pensato per un uso individuale."}, "Collettiva": {"axis": "Scala d’uso", "en": "Collective", "def_": "Pensato per un uso collettivo."}, "Ibrida": {"axis": "Scala d’uso", "en": "Hybrid", "def_": "Uso sia individuale sia collettivo."}} };
@@ -1011,113 +1003,6 @@ document.getElementById("langbtn").onclick = () => {
 };
 document.getElementById("about-close").onclick = () => about.close();
 about.addEventListener("click", e => { if (e.target === about) about.close(); });
-// Export: the whole object database as CSV (one row per object, Italian and English columns), for Airtable.
-function exportCols() {
-  const KNOWN = ["id","orig","tipo","nome","cat","data","autore","coll","comp","uso","storia","mot","conf","code","refs","imgs","node","en","ep","credit","_hay"];
-  const extra = [...new Set(OBJ.flatMap(o => Object.keys(o).filter(k => !KNOWN.includes(k) && typeof o[k] === "string" && !o[k].startsWith("data:"))))];
-  const en = (o, k) => (o.en && typeof o.en[k] === "string") ? o.en[k] : "";
-  const AXN = {mem:"Tipi di memoria", pri:"Principio organizzativo", mec:"Meccanismi attivanti", loc:"Localizzazione del contenuto", age:"Agency mnemonica", tem:"Temporalità d’uso", sca:"Scala d’uso"};
-  const cols = [
-    ["ID", o => o.id],
-    ["Origine", o => o.orig === "young" ? "Fondo Young" : "Esterno"],
-    ["Tipologia", o => I18N.it["tipo_" + o.tipo] || ""],
-    ["Nome", o => o.nome], ["Name (EN)", o => en(o, "nome")],
-    ["Categoria", o => o.cat], ["Category (EN)", o => en(o, "cat")],
-    ["Datazione e luogo", o => o.data], ["Date and place (EN)", o => en(o, "data")],
-    ["Autore/Editore", o => o.autore], ["Author/Publisher (EN)", o => en(o, "autore")],
-    ["Collocazione", o => o.coll], ["Held at (EN)", o => en(o, "coll")],
-    ["Composizione", o => o.comp], ["Composition (EN)", o => en(o, "comp")],
-    ["Istruzioni per l’uso", o => o.uso], ["Instructions for use (EN)", o => en(o, "uso")],
-    ["Notizie storiche", o => o.storia], ["Historical notes (EN)", o => en(o, "storia")],
-    ...AXES.map(a => [AXN[a.k], o => (o.code[a.k] || []).join(", ")]),
-    ["Motivazione della codifica", o => o.mot], ["Coding rationale (EN)", o => en(o, "mot")],
-    ["Confidenza", o => o.conf],
-    ["Epoca inizio", o => o.ep ? o.ep[0] : ""], ["Epoca fine", o => o.ep ? o.ep[1] : ""],
-    ...Array.from({length: Math.max(0, ...OBJ.map(o => (o.refs || []).length))}, (_, i) => [
-      [`Riferimento ${i + 1}`, o => ((o.refs || [])[i] || [])[0] || ""],
-      [`Link ${i + 1}`, o => ((o.refs || [])[i] || [])[1] || "", "url"],
-    ]).flat(),
-    ["Numero immagini", o => (o.imgs || []).length],
-    ["File immagini", o => (o.imgs || []).map((s, i) => `${o.id}_${i + 1}.${extOf(s)}`).join(", ")],
-    ["Crediti immagine", o => o.credit ? `${o.credit.pre || ""}${o.credit.name || ""}${o.credit.post || ""} ${o.credit.url || ""}`.trim() : ""],
-    ...extra.map(k => [k, o => typeof o[k] === "string" ? o[k] : ""]),
-  ];
-  return cols;
-}
-function exportCSV() {
-  const cols = exportCols();
-  const q = v => '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"';
-  return [cols.map(c => q(c[0])).join(","), ...OBJ.map(o => cols.map(c => q(c[1](o))).join(","))].join("\r\n");
-}
-// Excel export: same columns as the CSV, with the reference links as clickable hyperlinks.
-async function exportXLSX() {
-  if (!window.XLSX) await new Promise((res, rej) => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
-  const cols = exportCols();
-  const aoa = [cols.map(c => c[0]), ...OBJ.map(o => cols.map(c => { const v = c[1](o); return v == null ? "" : v; }))];
-  const ws = XLSX.utils.aoa_to_sheet(aoa);
-  cols.forEach((c, ci) => {
-    if (c[2] !== "url") return;
-    OBJ.forEach((o, ri) => {
-      const ref = XLSX.utils.encode_cell({r: ri + 1, c: ci}), cell = ws[ref];
-      if (cell && /^https?:\/\//.test(cell.v)) cell.l = { Target: cell.v, Tooltip: cell.v };
-    });
-  });
-  ws["!cols"] = cols.map(c => ({ wch: c[2] === "url" ? 40 : /^(Composizione|Istruzioni|Notizie|Motivazione|Composition|Instructions|Historical|Coding)/.test(c[0]) ? 60 : 22 }));
-  ws["!freeze"] = { xSplit: 4, ySplit: 1 };
-  const wb = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb, ws, "Database");
-  const buf = XLSX.write(wb, { bookType: "xlsx", type: "array" });
-  return new Blob([buf], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" });
-}
-const exportbtn = document.getElementById("exportbtn"), exportbox = document.getElementById("exportbox"), exporttxt = document.getElementById("exporttxt"), copymsg = document.getElementById("copymsg");
-// Real downloads through the platform's downloads capability; the textarea stays as a fallback.
-let DL = null;
-try { if (window.claude && claude.use) claude.use("downloads").then(d => { DL = d; }, () => {}); } catch (e) {}
-function extOf(src) { return String(src).startsWith("data:image/") ? src.slice(11, src.indexOf(";")).replace("jpeg", "jpg").replace("svg+xml", "svg") : (String(src).split(".").pop() || "jpg"); }
-async function saveFile(filename, data) {
-  if (!DL) { try { if (window.claude && window.claude.use) DL = await window.claude.use("downloads"); } catch (e) {} }
-  if (!DL) {
-    // Outside claude.ai (e.g. GitHub Pages) a normal browser download works.
-    try {
-      const blob = data instanceof Blob ? data : new Blob([data], { type: "text/csv;charset=utf-8" });
-      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = filename;
-      document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
-      return "saved";
-    } catch (e) { return "unavailable"; }
-  }
-  try { await DL.save({filename, data}); return "saved"; } catch (e) { return (e && e.code === "declined") ? "declined" : "unavailable"; }
-}
-const csvmsg = document.getElementById("csvmsg"), imgmsg = document.getElementById("imgmsg");
-exportbtn.onclick = async () => {
-  const csv = exportCSV(); csvmsg.textContent = ""; copymsg.textContent = "";
-  const r = await saveFile("costellazioni-mnemoniche.csv", "﻿" + csv);
-  if (r === "unavailable") { exporttxt.value = csv; exportbox.hidden = false; csvmsg.textContent = T("dlFail"); }
-};
-document.getElementById("xlsxbtn").onclick = async () => {
-  const msg = document.getElementById("xlsxmsg"); msg.textContent = T("xlsxWorking");
-  try {
-    const r = await saveFile("costellazioni-mnemoniche.xlsx", await exportXLSX());
-    msg.textContent = r === "saved" || r === "declined" ? "" : T("dlUnavailable");
-  } catch (e) { msg.textContent = T("dlUnavailable"); }
-};
-document.getElementById("imgbtn").onclick = async () => {
-  imgmsg.textContent = T("zipping");
-  try {
-    if (!window.JSZip) await new Promise((res, rej) => { const s = document.createElement("script"); s.src = "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"; s.onload = res; s.onerror = rej; document.head.appendChild(s); });
-    const zip = new JSZip(); let n = 0;
-    for (const o of OBJ) {
-      const list = o.imgs || [];
-      for (let i = 0; i < list.length; i++) { const blob = await (await fetch(list[i])).blob(); zip.file(`${o.id}_${i + 1}.${extOf(list[i])}`, blob); n++; }
-    }
-    const out = await zip.generateAsync({type: "blob"});
-    const r = await saveFile("costellazioni-mnemoniche-immagini.zip", out);
-    imgmsg.textContent = r === "saved" ? T("imgDone", n) : r === "declined" ? "" : T("dlUnavailable");
-  } catch (e) { imgmsg.textContent = T("dlUnavailable"); }
-};
-document.getElementById("copybtn").onclick = () => {
-  const done = ok => { copymsg.textContent = T(ok ? "copied" : "copyFail"); if (!ok) { exporttxt.focus(); exporttxt.select(); } };
-  try { navigator.clipboard.writeText(exporttxt.value).then(() => done(true), () => done(false)); } catch (e) { done(false); }
-};
 applyStatic();
 syncControls();
 thr.value = state.thr; thrv.textContent = T("dec", state.thr);
