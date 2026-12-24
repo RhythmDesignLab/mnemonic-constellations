@@ -1,5 +1,5 @@
 window.CM_DATA = {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "objects": [
   {
    "id": "YF01",
@@ -3944,7 +3944,10 @@ window.CM_DATA = {
      "https://benjamins.com/online/emetbib/publications/9914"
     ]
    ],
-   "imgs": []
+   "imgs": [
+    "img/EX24_1.jpg"
+   ],
+   "node": "img/thumb/EX24.jpg"
   }
  ]
 };
